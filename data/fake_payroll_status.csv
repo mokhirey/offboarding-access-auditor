@@ -1,0 +1,8 @@
+employee_id,email,status,last_pay_date,data_status
+EMP-0901,nina.volkova@fake-cedar.example,terminated,2025-12-31,"FAKE — synthetic demo row, not a real person"
+EMP-0902,omar.haddad@fake-cedar.example,terminated,2026-01-02,"FAKE — synthetic demo row, not a real person"
+EMP-0903,leah.kim@fake-cedar.example,terminated,2025-12-31,"FAKE — synthetic demo row, not a real person"
+EMP-0904,theo.brooks@fake-cedar.example,terminated,2026-01-03,"FAKE — synthetic demo row, not a real person"
+EMP-0905,maya.chen@fake-cedar.example,terminated,2026-01-06,"FAKE — synthetic demo row, not a real person"
+EMP-0906,jonah.reeves@fake-cedar.example,active,2025-12-31,"FAKE — synthetic demo row, not a real person"
+EMP-1001,priya.shah@fake-cedar.example,active,2025-12-31,"FAKE — synthetic demo row, not a real person"

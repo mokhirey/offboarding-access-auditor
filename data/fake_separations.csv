@@ -1,0 +1,7 @@
+employee_id,full_name,work_email,department,title,employment_type,last_day,separation_type,manager_email,exit_interview,equipment_returned,data_status
+EMP-0901,Nina Volkova,nina.volkova@fake-cedar.example,Engineering,Software Engineer,full_time,2025-12-19,voluntary,alex.chen@fake-cedar.example,completed,yes,"FAKE — synthetic demo row, not a real person"
+EMP-0902,Omar Haddad,omar.haddad@fake-cedar.example,Engineering,Staff Engineer,full_time,2026-01-02,involuntary,alex.chen@fake-cedar.example,not_applicable,yes,"FAKE — synthetic demo row, not a real person"
+EMP-0903,Leah Kim,leah.kim@fake-cedar.example,Sales,Account Executive,full_time,2025-12-31,voluntary,elena.vasquez@fake-cedar.example,completed,yes,"FAKE — synthetic demo row, not a real person"
+EMP-0904,Theo Brooks,theo.brooks@fake-cedar.example,Engineering,Software Engineer,contractor,2026-01-03,contract_end,alex.chen@fake-cedar.example,not_applicable,pending,"FAKE — synthetic demo row, not a real person"
+EMP-0905,Maya Chen,maya.chen@fake-cedar.example,Sales,Sales Operations Manager,full_time,2026-01-06,voluntary,elena.vasquez@fake-cedar.example,not_scheduled,yes,"FAKE — synthetic demo row, not a real person"
+EMP-0906,Jonah Reeves,jonah.reeves@fake-cedar.example,Finance,Finance Analyst,full_time,2025-11-15,voluntary,dana.brooks@fake-cedar.example,completed,yes,"FAKE — synthetic demo row, not a real person"

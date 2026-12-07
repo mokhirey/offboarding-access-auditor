@@ -1,0 +1,8 @@
+employee_id,email,device_id,enrollment_status,last_checkin,returned,data_status
+EMP-0901,nina.volkova@fake-cedar.example,MDM-8811,unenrolled,2025-12-19,yes,"FAKE — synthetic demo row, not a real person"
+EMP-0902,omar.haddad@fake-cedar.example,MDM-8812,unenrolled,2026-01-02,yes,"FAKE — synthetic demo row, not a real person"
+EMP-0903,leah.kim@fake-cedar.example,MDM-8813,unenrolled,2025-12-31,yes,"FAKE — synthetic demo row, not a real person"
+EMP-0904,theo.brooks@fake-cedar.example,MDM-8814,enrolled,2026-01-08,pending,"FAKE — synthetic demo row, not a real person"
+EMP-0905,maya.chen@fake-cedar.example,MDM-8815,unenrolled,2026-01-06,yes,"FAKE — synthetic demo row, not a real person"
+EMP-0906,jonah.reeves@fake-cedar.example,MDM-8816,unenrolled,2025-11-14,yes,"FAKE — synthetic demo row, not a real person"
+EMP-1001,priya.shah@fake-cedar.example,MDM-9001,enrolled,2026-01-09,no,"FAKE — synthetic demo row, not a real person"

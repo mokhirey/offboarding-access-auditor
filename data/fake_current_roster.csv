@@ -1,0 +1,7 @@
+employee_id,full_name,work_email,department,status,data_status
+EMP-1001,Priya Shah,priya.shah@fake-cedar.example,Engineering,active,"FAKE — synthetic demo row, not a real person"
+EMP-1002,Sam Okonkwo,sam.okonkwo@fake-cedar.example,Sales,active,"FAKE — synthetic demo row, not a real person"
+EMP-0040,Alex Chen,alex.chen@fake-cedar.example,Engineering,active,"FAKE — synthetic demo row, not a real person"
+EMP-0041,Elena Vasquez,elena.vasquez@fake-cedar.example,Sales,active,"FAKE — synthetic demo row, not a real person"
+EMP-0042,Dana Brooks,dana.brooks@fake-cedar.example,Finance,active,"FAKE — synthetic demo row, not a real person"
+EMP-0043,Samira Ortiz,samira.ortiz@fake-cedar.example,Engineering,active,"FAKE — synthetic demo row, not a real person"
